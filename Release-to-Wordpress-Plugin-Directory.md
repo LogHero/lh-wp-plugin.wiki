@@ -12,3 +12,4 @@ Create a new pull request for review with base branch `master`. After this pull 
 
 * [Upload with SVN](https://developer.wordpress.org/plugins/wordpress-org/how-to-use-subversion/)
 * [How Plugin Assets Work](https://developer.wordpress.org/plugins/wordpress-org/plugin-assets/)
+* [How readme.txt Works](https://developer.wordpress.org/plugins/wordpress-org/how-your-readme-txt-works/)
