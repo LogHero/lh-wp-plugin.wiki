@@ -1,12 +1,18 @@
 ### Release Steps
-
+#### Create Release Branch
 We are following the Gitflow Workflow as described [here](https://www.atlassian.com/git/tutorials/comparing-workflows/gitflow-workflow). Before releasing a new version of this plugin, create a new release branch for review and testing:
 ```
 git flow release start <release-version>
 ```
-This will create a new branch `release/<release-version>`. Increase version numbers and client id in the [plugin main file](https://github.com/atript/lh-wp-plugin/blob/develop/loghero/loghero.php) and the **TODO readme.txt**. Create a change log with the most important changes on the plugin.
-
-Create a new pull request for review with base branch `master`. After this pull request is approved, merge into master and **TODO tag the current HEAD with the release version**:
+This will create a new branch `release/<release-version>`.
+#### Increase Version Number
+Increase version numbers and client id in the [plugin main file](https://github.com/atript/lh-wp-plugin/blob/develop/loghero/loghero.php) and the **TODO readme.txt**. Create a change log with the most important changes on the plugin.
+#### Review
+Create a new pull request for review with base branch `master`.
+#### Upload to WordPress Plugin Directory
+After this pull request is approved, update the `trunk` folder of the [LogHero WordPress plugin SVN repository](http://plugins.svn.wordpress.org/loghero/) with the contents of the `loghero` folder. If screenshots, icons or banners have changed, update the `assets` folder from the `assets` folder of the GitHub repository as well. Follow the [WordPress SVN guide](https://developer.wordpress.org/plugins/wordpress-org/how-to-use-subversion/) to commit the changes and create release branches. **The new plugin version is now live**.
+#### Update master Branch
+After the new plugin version has been test: Merge into master and **TODO tag the current HEAD with the release version**:
 
 ### Useful links
 
