@@ -15,7 +15,7 @@ After this pull request is approved, update the `trunk` folder of the [LogHero W
 **The new plugin version is now live!!!**
 
 ### Update master Branch
-After the new plugin version has been test: Merge into master and **TODO tag the current HEAD with the release version**:
+After the new plugin version has been test: Merge into master and create a new release the PHP SDK and the WordPress plugin following the [instructions from GitHub](https://help.github.com/articles/creating-releases/).
 
 ## Useful links
 
