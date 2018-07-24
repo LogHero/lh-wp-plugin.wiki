@@ -9,6 +9,10 @@ This will create a new branch `release/<release-version>`.
 Increase version numbers and client id in the [plugin globals](https://github.com/LogHero/lh-wp-plugin/blob/develop/loghero/LogHeroGlobals.php), the [plugin main file](https://github.com/atript/lh-wp-plugin/blob/develop/loghero/loghero.php) and the [readme.txt](https://github.com/LogHero/lh-wp-plugin/blob/develop/loghero/readme.txt). Create a change log with the most important changes on the plugin.
 ### Review
 Create a new pull request for review with base branch `master`.
+
+### Update Changelog and Upgrade Notification
+Follow the recommendations from [keepachangelog](https://keepachangelog.com/en/0.3.0/).
+
 ### Upload to WordPress Plugin Directory
 After this pull request is approved, update the `trunk` folder of the [LogHero WordPress plugin SVN repository](http://plugins.svn.wordpress.org/loghero/) with the contents of the `loghero` folder. If screenshots, icons or banners have changed, update the `assets` folder from the `assets` folder of the GitHub repository as well. Follow the [WordPress SVN guide](https://developer.wordpress.org/plugins/wordpress-org/how-to-use-subversion/) to commit the changes and create a new release branch.
 
