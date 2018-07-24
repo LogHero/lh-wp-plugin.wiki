@@ -6,7 +6,7 @@ git flow release start <release-version>
 ```
 This will create a new branch `release/<release-version>`.
 ### Increase Version Number
-Increase version numbers and client id in the [plugin main file](https://github.com/atript/lh-wp-plugin/blob/develop/loghero/loghero.php) and the [readme.txt](https://github.com/LogHero/lh-wp-plugin/blob/develop/loghero/readme.txt). Create a change log with the most important changes on the plugin.
+Increase version numbers and client id in the [plugin globals](https://github.com/LogHero/lh-wp-plugin/blob/develop/loghero/LogHeroGlobals.php), the [plugin main file](https://github.com/atript/lh-wp-plugin/blob/develop/loghero/loghero.php) and the [readme.txt](https://github.com/LogHero/lh-wp-plugin/blob/develop/loghero/readme.txt). Create a change log with the most important changes on the plugin.
 ### Review
 Create a new pull request for review with base branch `master`.
 ### Upload to WordPress Plugin Directory
