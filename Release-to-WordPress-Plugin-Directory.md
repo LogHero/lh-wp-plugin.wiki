@@ -14,12 +14,12 @@ Create a new pull request for review with base branch `master`.
 Follow the recommendations from [keepachangelog](https://keepachangelog.com/en/0.3.0/).
 
 ### Upload to WordPress Plugin Directory
-After this pull request is approved, update the `trunk` folder of the [LogHero WordPress plugin SVN repository](http://plugins.svn.wordpress.org/loghero/) with the contents of the `loghero` folder. If screenshots, icons or banners have changed, update the `assets` folder from the `assets` folder of the GitHub repository as well. Follow the [WordPress SVN guide](https://developer.wordpress.org/plugins/wordpress-org/how-to-use-subversion/) to commit the changes and create a new release branch.
+After this pull request is approved, update the `trunk` folder of the [LogHero WordPress plugin SVN repository](http://plugins.svn.wordpress.org/loghero/) with the contents of the `loghero` folder. If screenshots, icons or banners have changed, update the `assets` folder from the `assets` folder of the GitHub repository as well. Follow the [WordPress SVN guide](https://developer.wordpress.org/plugins/wordpress-org/how-to-use-subversion/) to commit the changes and tag a new release.
 
 **The new plugin version is now live!!!**
 
 ### Update master Branch
-After the new plugin version has been tested: Merge into master and create a new release the PHP SDK and the WordPress plugin following the [instructions from GitHub](https://help.github.com/articles/creating-releases/).
+After the new plugin version has been tested: Merge into master and create a new release for the PHP SDK and the WordPress plugin following the [instructions from GitHub](https://help.github.com/articles/creating-releases/).
 
 ## Useful links
 
