@@ -14,7 +14,12 @@ Create a new pull request for review with base branch `master`.
 Follow the recommendations from [keepachangelog](https://keepachangelog.com/en/0.3.0/).
 
 ### Upload to WordPress Plugin Directory
-After this pull request is approved, update the `trunk` folder of the [LogHero WordPress plugin SVN repository](http://plugins.svn.wordpress.org/loghero/) with the contents of the `loghero` folder. If screenshots, icons or banners have changed, update the `assets` folder from the `assets` folder of the GitHub repository as well. Follow the [WordPress SVN guide](https://developer.wordpress.org/plugins/wordpress-org/how-to-use-subversion/) to commit the changes and tag a new release.
+After this pull request is approved, update the `trunk` folder of the [LogHero WordPress plugin SVN repository](http://plugins.svn.wordpress.org/loghero/) with the contents of the `loghero` folder:
+```
+cp -r <lh-wp-plugin-clone>/loghero/* <wordpress-loghero-svn-checkout>/trunk/
+```
+
+If screenshots, icons or banners have changed, update the `assets` folder from the `assets` folder of the GitHub repository as well. Follow the [WordPress SVN guide](https://developer.wordpress.org/plugins/wordpress-org/how-to-use-subversion/) to commit the changes and tag a new release.
 
 **The new plugin version is now live!!!**
 
