@@ -16,6 +16,8 @@ Follow the recommendations from [keepachangelog](https://keepachangelog.com/en/0
 ### Upload to WordPress Plugin Directory
 After this pull request is approved, update the `trunk` folder of the [LogHero WordPress plugin SVN repository](http://plugins.svn.wordpress.org/loghero/) with the contents of the `loghero` folder:
 ```
+cd <lh-wp-plugin-clone>/loghero/sdk/
+composer install --no-dev
 cp -r <lh-wp-plugin-clone>/loghero/* <wordpress-loghero-svn-checkout>/trunk/
 ```
 
