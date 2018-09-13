@@ -14,8 +14,9 @@ Create a new pull request for review with base branch `master`.
 Follow the recommendations from [keepachangelog](https://keepachangelog.com/en/0.3.0/).
 
 ### Upload to WordPress Plugin Directory
-After this pull request is approved, update the `trunk` folder of the [LogHero WordPress plugin SVN repository](http://plugins.svn.wordpress.org/loghero/) with the contents of the `loghero` folder:
+After this pull request is approved, clone the GitHub repository and update the `trunk` folder of the [LogHero WordPress plugin SVN repository](http://plugins.svn.wordpress.org/loghero/) with the contents of the `loghero` folder:
 ```
+git clone --recursive -b release/<release-version> git@github.com:LogHero/lh-wp-plugin.git
 cd <lh-wp-plugin-clone>/loghero/sdk/
 composer install --no-dev
 cp -r <lh-wp-plugin-clone>/loghero/* <wordpress-loghero-svn-checkout>/trunk/
