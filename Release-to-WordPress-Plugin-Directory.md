@@ -27,7 +27,7 @@ If screenshots, icons or banners have changed, update the `assets` folder from t
 **The new plugin version is now live!!!**
 
 ### Update master Branch
-After the new plugin version has been tested: Merge into master and create a new release for the PHP SDK and the WordPress plugin following the [instructions from GitHub](https://help.github.com/articles/creating-releases/).
+After the new plugin version has been tested: Merge into master and create a new release from the **master branch** for the PHP SDK and the WordPress plugin following the [instructions from GitHub](https://help.github.com/articles/creating-releases/).
 
 ## Useful links
 
